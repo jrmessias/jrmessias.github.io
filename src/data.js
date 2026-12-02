@@ -283,6 +283,20 @@ export const CV_DATA = {
             image: "/assets/f1-almanaque.webp",
             tags: ["F1", "IA", {pt: "Dados", en: "Data"}, "Vercel"],
             year: "2026"
+        },
+        {
+            name: {
+                pt: "Curiosidades do Anjinho - LP",
+                en: "Curiosities of the Little One - LP"
+            },
+            description: {
+                pt: "Página de venda de infoprodutos para pais e crianças.",
+                en: "Page for selling info-products for parents and children."
+            },
+            url: "https://curiosidades-do-anjinho.vercel.app/",
+            image: "/assets/lp-curiosidades-do-anjinho.webp",
+            tags: ["Vercel", "LP", "Landing Page", {pt: "Venda", en: "Sales"}, {pt: "Jogos", en: "Games"}, {pt: "Atividades", en: "Activities"}],
+            year: "2026"
         }
     ],
     events: [
